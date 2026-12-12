@@ -1,0 +1,32 @@
+@font-face{font-family:"Space Grotesk";src:url(SpaceGrotesk-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(SpaceGrotesk-Bold.ttf);font-weight:700;font-display:swap}
+:root{--bg:#0a0d14;--text:#f5f7fa;--soft:#b4c0d0;--cyan:#00e5ff;--line:#263245}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.125rem/1.6 "Space Grotesk",system-ui,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--cyan);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:2px}
+header .wrap{display:flex;flex-wrap:wrap;gap:.75rem 2rem;align-items:center;justify-content:space-between;padding-block:1.5rem}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--text);text-decoration:none;font-weight:700;font-size:1.25rem}
+.brand img{width:44px;height:44px;border-radius:10px}
+nav{display:flex;gap:1.5rem}
+nav a{color:var(--text)}
+h1{font-size:clamp(2.6rem,8vw,5.5rem);line-height:1;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h2{font-size:1.6rem;line-height:1.2;letter-spacing:-.015em;margin:0 0 1rem;text-wrap:balance}
+h3{font-size:1.125rem;margin:0 0 .25rem}
+p,ul{margin:0 0 1rem;max-width:62ch}
+ul{padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.hero{padding-block:clamp(3rem,9vw,7rem) clamp(3rem,7vw,5rem)}
+.beam{height:3px;margin:2rem 0;background:linear-gradient(90deg,var(--cyan) 70%,transparent)}
+.lead{font-size:1.35rem;line-height:1.5;color:var(--soft);max-width:46ch}
+section.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem 3rem;padding-block:2.5rem;border-top:1px solid var(--line)}
+.item+.item{margin-top:1.25rem}
+.item p{color:var(--soft);margin:0}
+.legal{padding-block:3rem 2rem}
+.legal h1{font-size:clamp(2.4rem,6vw,4rem)}
+.legal .date{color:var(--soft);margin-top:1.25rem}
+footer{border-top:1px solid var(--line);margin-top:2rem;color:var(--soft)}
+footer .wrap{padding-block:2rem}
+footer p{margin:0 0 .5rem}
+@media(max-width:44rem){section.row{grid-template-columns:minmax(0,1fr)}}
